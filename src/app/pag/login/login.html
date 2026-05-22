@@ -1,0 +1,35 @@
+<p>Ya esta andando mani</p>
+
+<div class = "login-container">
+    <div class = "login-card">
+
+        <h1>Bar Cabaña</h1>
+        <p>Sistema de Gestión VIP</p>
+
+        <input
+            type = "email"
+            placeholder = "Correo"
+            [(ngModel)] = "correo">
+
+        <input
+            type = "password"
+            placeholder = "Contraseña"
+            [(ngModel)] = "password">
+
+        <button (click) = "iniciarSesion ()">
+            Iniciar Sesión
+        </button>
+
+        <div class = "demo-users">
+            <p>ADMIN</p>
+            <small>admin@bar.com / 123</small>
+
+            <p>STAFF</p>
+            <small>staff@bar.com / 123</small>
+
+            <p>CLIENTE</p>
+            <small>cliente@bar.com / 123</small>
+
+        </div>
+    </div>
+</div>
