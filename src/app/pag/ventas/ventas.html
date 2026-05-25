@@ -1,1 +1,60 @@
-<p>ventas works!</p>
+<app-layout>
+    <h1>Gestión de Ventas</h1>
+    <div class = "formulario">
+        <input
+            type = "text"
+            placeholder = "Cliente"
+            [(ngModel)] = "cliente">
+
+        <input
+            type = "text"
+            placeholder = "Producto"
+            [(ngModel)] = "producto">
+
+        <input
+            type = "number"
+            placeholder = "Cantidad"
+            [(ngModel)] = "cantidad">
+
+        <input
+            type = "number"
+            placeholder = "Precio"
+            [(ngModel)] = "precio">
+
+        <button (click) = "agregarVenta()">
+            Registrar Venta
+        </button>
+    </div>
+    <div class = "tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Total</th>
+                    <th>Fecha</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor = "let venta of ventas">
+                    <td>{{ venta.cliente }}</td>
+                    <td>{{ venta.producto }}</td>
+                    <td>{{ venta.cantidad }}</td>
+                    <td>${{ venta.precio }}</td>
+                    <td>${{ venta.total }}</td>
+                    <td>{{ venta.fecha }}</td>
+                    <td>
+                        <button
+                            class = "eliminar"
+                            (click) = "eliminarVenta(venta.id)">
+                            Eliminar
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</app-layout>

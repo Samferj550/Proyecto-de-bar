@@ -3,4 +3,5 @@ export interface Reserva {
     cliente: string;
     fecha: string;
     personas: number;
-    estado: string;}
+    estado: string;
+    hora: string;}

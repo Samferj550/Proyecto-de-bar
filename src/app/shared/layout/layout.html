@@ -1,19 +1,82 @@
-<p>QQQQQQQQQQQAAAAAAAAAAAAAAA</p>
+<app-toast></app-toast>
 
-<div class="layout-container">
-
-    <app-sidebar></app-sidebar>
-
-    <div class="main-content">
-
-        <app-topbar></app-topbar>
-
-        <div class="page-content">
-
-            <ng-content></ng-content>
-
+<div class = "layout">
+    <aside class = "sidebar">
+        <div class = "logo">
+            <h2>Bar Cabaña</h2>
+            <p>Sistema VIP</p>
         </div>
 
-    </div>
+        <nav>
+            <ng-container *ngIf = "rol === 'admin'">
+                <a routerLink = "/admin">
+                    Inicio
+                </a>
+                <a routerLink = "/inventario">
+                    Inventario
+                </a>
+                <a routerLink = "/ventas">
+                    Ventas
+                </a>
+                <a routerLink = "/clientes">
+                    Clientes
+                </a>
+                <a routerLink = "/reservas">
+                    Reservas
+                </a>
+                <a routerLink = "/membresias">
+                    Membresías
+                </a>
+                <a routerLink = "/reportes">
+                    Reportes
+                </a>
+            </ng-container>
 
+            <ng-container *ngIf = "rol === 'cliente'">
+                <a routerLink = "/cliente">
+                    Inicio
+                </a>
+                <a routerLink = "/reservas">
+                    Mis Reservas
+                </a>
+                <a routerLink = "/menu">
+                    Menú
+                </a>
+                <a routerLink = "/cliente/recomendaciones">
+                    Recomendaciones IA
+                </a>
+                <a routerLink = "/membresias">
+                    Mi Membresía
+                </a>
+            </ng-container>
+
+            <ng-container *ngIf = "rol === 'staff'">
+                <a routerLink="/staff">
+                    Inicio
+                </a>
+                <a routerLink="/ventas">
+                    Ventas
+                </a>
+                <a routerLink="/reservas">
+                    Reservas
+                </a>
+                <a routerLink="/clientes">
+                    Clientes
+                </a>
+                <a routerLink="/menu">
+                    Menú
+                </a>
+            </ng-container>
+
+        </nav>
+
+        <div class = "bottom">
+            <button (click) = "logout()">
+                Cerrar sesión
+            </button>
+        </div>
+    </aside>
+    <main class = "contenido">
+        <ng-content></ng-content>
+    </main>
 </div>

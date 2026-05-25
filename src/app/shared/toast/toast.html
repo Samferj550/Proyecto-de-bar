@@ -1,0 +1,6 @@
+<div
+    class = "toast"
+    *ngIf = "toastService.visible"
+    [ngClass] = "toastService.tipo">
+    {{ toastService.mensaje }}
+</div>

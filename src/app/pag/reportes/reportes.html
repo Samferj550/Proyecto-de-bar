@@ -1,7 +1,10 @@
-<p>reportes works!</p>
-
 <app-layout>
     <h1>Reportes del Sistema</h1>
+        <button
+            class = "btn-pdf"
+            (click) = "exportarPDF()">
+            Exportar PDF
+        </button>
     <div class = "stats">
         <div class = "card">
             <h2>Productos</h2>
@@ -19,6 +22,9 @@
         <div class = "card">
             <h2>Membresías</h2>
             <p>{{ totalMembresias }}</p>
+        </div>
+        <div class="grafica-container">
+            <canvas id="grafica"></canvas>
         </div>
     </div>
 </app-layout>

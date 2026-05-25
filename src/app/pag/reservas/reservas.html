@@ -1,5 +1,3 @@
-<p>reservas works!</p>
-
 <app-layout>
     <h1>Gestión de Reservas</h1>
     <div class = "formulario">
@@ -21,6 +19,27 @@
             Reservar
         </button>
 
+        <h2 class = "titulo-calendario">
+            Reservas Registradas
+        </h2>
+    <div class = "reservas-grid">
+    <div
+        class = "reserva-card"
+        *ngFor = "let reserva of reservas">
+        <h3>
+            {{ reserva.cliente }}
+        </h3>
+        <p>
+            {{ reserva.fecha }}
+        </p>
+        <p>
+            {{ reserva.hora }}
+        </p>
+        <p>
+            {{ reserva.personas }} personas
+        </p>
+    </div>
+    </div>
     </div>
     <div class = "tabla">
         <table>

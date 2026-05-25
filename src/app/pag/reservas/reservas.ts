@@ -15,6 +15,7 @@ export class Reservas {
   reservas: Reserva [] = [];
   cliente = '';
   fecha = '';
+  hora = '';
   personas = 1;
 
   constructor (private reservasService: ReservasService){
@@ -24,6 +25,7 @@ export class Reservas {
     if (
       !this.cliente ||
       !this.fecha ||
+      !this.hora ||
       this.personas <= 0){alert ('Datos inválidos');
       return;}
 
@@ -31,6 +33,7 @@ export class Reservas {
       id: Date.now (),
       cliente: this.cliente,
       fecha: this.fecha,
+      hora: this.hora,
       personas: this.personas,
       estado: 'Pendiente'};
 
@@ -38,6 +41,7 @@ export class Reservas {
     this.reservas = this.reservasService.obtenerReservas ();
     this.cliente = '';
     this.fecha = '';
+    this.hora = '';
     this.personas = 1;}
 
   eliminarReserva (id:number){

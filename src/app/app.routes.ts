@@ -14,6 +14,7 @@ import { authGuard } from './core/guards/auth-guard';
 import { adminGuard } from './core/guards/admin-guard';
 import { staffGuard } from './core/guards/staff-guard';
 import { clienteGuard } from './core/guards/cliente-guard';
+import { AnalisisCliente } from './pag/analisis-cliente/analisis-cliente';
 
 export const routes: Routes = [
     {path: '',
@@ -27,6 +28,10 @@ export const routes: Routes = [
     component: DashboardCliente,
     canActivate: [authGuard, clienteGuard]},
 
+    {path:'cliente/recomendaciones',
+    component: AnalisisCliente,
+    canActivate:[authGuard, clienteGuard]},
+
     {path: 'staff',
     component: DashboardStaff,
     canActivate: [authGuard, staffGuard]},
@@ -36,7 +41,8 @@ export const routes: Routes = [
     canActivate: [authGuard, staffGuard]},
 
     {path: 'ventas',
-    component: Ventas},
+    component: Ventas,
+    canActivate: [authGuard, staffGuard]},
 
     {path: 'clientes',
     component: Clientes,

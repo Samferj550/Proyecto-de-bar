@@ -19,3 +19,22 @@
 .card p {
     font-size: 3rem;
     font-weight: bold;}
+
+.grafica-container {
+    margin-top: 3rem;
+    background: #1f1f1f;
+    padding: 2rem;
+    border-radius: 20px;}
+
+.btn-pdf {
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 14px;
+    background: #ffb347;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;}
+
+.btn-pdf:hover {transform: scale(1.03);}

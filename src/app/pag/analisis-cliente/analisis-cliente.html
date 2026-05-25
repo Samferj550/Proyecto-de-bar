@@ -1,0 +1,45 @@
+<app-layout>
+    <h1>
+        Recomendador Inteligente
+    </h1>
+    <p class = "subtitulo">
+        ¿Qué deseas hoy?
+    </p>
+    <div class = "opciones">
+        <button
+            (click) = "recomendar ('popular')">
+            Bebidas populares
+        </button>
+        <button
+            (click) = "recomendar ('promo')">
+            Promociones
+        </button>
+        <button
+            (click) = "recomendar ('vip')">
+            Recomendaciones VIP
+        </button>
+        <button
+            (click) = "recomendar ('grupos')">
+            Algo para grupos
+        </button>
+        <button
+            (click) = "recomendar ('ligero')">
+            Comida ligera
+        </button>
+        <button
+            (click) = "recomendar ('noche')">
+            Ideal para noche
+        </button>
+    </div>
+    <div
+        class = "respuesta"
+        *ngIf = "respuesta">
+
+        <h2>
+            Recomendación Inteligente
+        </h2>
+        <pre>
+            {{ respuesta }}
+        </pre>
+    </div>
+</app-layout>

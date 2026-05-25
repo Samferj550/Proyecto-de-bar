@@ -1,28 +1,44 @@
-<p>Este tambien funciona mani</p>
-
 <app-layout>
-    <h1>Dashboard Administrador</h1>
-
-    <div class = "cards">
-        <div class = "card">
-            <h2>$25.000</h2>
-            <p>Ventas Hoy</p>
-        </div>
-
-        <div class="card">
-            <h2>120</h2>
-            <p>Clientes VIP</p>
-        </div>
-
-        <div class = "card">
-            <h2>15</h2>
-            <p>Reservas</p>
-        </div>
-
-        <div class = "card">
-            <h2>8</h2>
-            <p>Stock Bajo</p>
+    <div class = "top-section">
+        <div>
+            <h1>
+                Panel Administrativo
+            </h1>
+            <p>
+                Bienvenido al sistema de gestión del bar
+            </p>
         </div>
     </div>
-
+    <div class = "stats-grid">
+        <div class = "stat-card">
+            <p>{{ totalProductos }}</p>
+            <span>Productos</span>
+        </div>
+        <div class = "stat-card">
+            <p>{{ totalClientes }}</p>
+            <span>Clientes</span>
+        </div>
+        <div class = "stat-card">
+            <p>{{ totalReservas }}</p>
+            <span>Reservas</span>
+        </div>
+        <div class = "stat-card">
+            <p>{{ totalMembresias }}</p>
+            <span>Membresías VIP</span>
+        </div>
+    </div>
+    <div class = "quick-actions">
+        <a routerLink = "/inventario" class = "action-card">
+            Inventario
+        </a>
+        <a routerLink = "/clientes" class = "action-card">
+            Clientes
+        </a>
+        <a routerLink = "/reservas" class = "action-card">
+            Reservas
+        </a>
+        <a routerLink = "/reportes" class = "action-card">
+            Reportes
+        </a>
+    </div>
 </app-layout>
