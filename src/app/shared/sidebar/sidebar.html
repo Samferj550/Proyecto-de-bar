@@ -1,0 +1,78 @@
+<p>AAAAA</p>
+
+<div class="sidebar">
+    <h2>Bar Cabaña</h2>
+
+    <ul>
+
+        <!--Esto es para el admin-->
+
+        @if(usuario?.rol === 'admin'){
+            <li routerLink="/admin">
+                Dashboard
+            </li>
+
+            <li routerLink="/inventario">
+                Inventario
+            </li>
+
+            <li routerLink="/ventas">
+                Ventas
+            </li>
+
+            <li routerLink="/clientes">
+                Clientes
+            </li>
+
+            <li routerLink="/reservas">
+                Reservas
+            </li>
+
+            <li routerLink="/membresias">
+                Membresías
+            </li>
+
+            <li routerLink="/reportes">
+                Reportes
+            </li>}
+
+        <!--Esto es para el staff-->
+
+        @if(usuario?.rol === 'staff'){
+            <li routerLink="/staff">
+                Dashboard
+            </li>
+
+            <li routerLink="/ventas">
+                Ventas
+            </li>
+
+            <li routerLink="/inventario">
+                Inventario
+            </li>
+
+            <li routerLink="/reservas">
+                Reservas
+            </li>}
+
+        <!-- Esto es para el cliente -->
+
+        @if(usuario?.rol === 'cliente'){
+            <li routerLink="/cliente">
+                Inicio
+            </li>
+
+            <li routerLink="/reservas">
+                Mis Reservas
+            </li>
+
+            <li routerLink="/menu">
+                Menú
+            </li>
+
+            <li routerLink="/membresias">
+                Beneficios VIP
+            </li>}
+
+    </ul>
+</div>

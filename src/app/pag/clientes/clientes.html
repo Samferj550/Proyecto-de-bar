@@ -1,1 +1,68 @@
 <p>clientes works!</p>
+
+<app-layout>
+    <h1>Gestión de Clientes</h1>
+    <div class = "formulario">
+        <input
+            type = "text"
+            placeholder = "Nombre"
+            [(ngModel)] = "nombre">
+
+        <input
+            type = "email"
+            placeholder = "Correo"
+            [(ngModel)] = "correo">
+
+        <input
+            type = "text"
+            placeholder = "Teléfono"
+            [(ngModel)] = "telefono">
+
+        <label class = "vip-check">
+            <input
+                type = "checkbox"
+                [(ngModel)] = "vip">
+            Cliente VIP
+        </label>
+        <button (click) = "agregarCliente ()">
+            Agregar
+        </button>
+    </div>
+    <div class = "tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Teléfono</th>
+                    <th>VIP</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor = "let cliente of clientes">
+                    <td>{{ cliente.nombre }}</td>
+                    <td>{{ cliente.correo }}</td>
+                    <td>{{ cliente.telefono }}</td>
+                    <td>
+                        @if (cliente.vip){
+                            <span class = "vip-badge">
+                                VIP
+                            </span>
+                        }@else {
+                            <span>
+                                Normal
+                            </span>}
+                    </td>
+                    <td>
+                        <button
+                            class = "eliminar"
+                            (click) = "eliminarCliente (cliente.id)">
+                            Eliminar
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</app-layout>

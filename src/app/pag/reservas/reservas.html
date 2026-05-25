@@ -1,1 +1,55 @@
 <p>reservas works!</p>
+
+<app-layout>
+    <h1>Gestión de Reservas</h1>
+    <div class = "formulario">
+        <input
+            type = "text"
+            placeholder = "Nombre cliente"
+            [(ngModel)] = "cliente">
+
+        <input
+            type = "date"
+            [(ngModel)] = "fecha">
+
+        <input
+            type = "number"
+            placeholder = "Personas"
+            [(ngModel)] = "personas">
+
+        <button (click) = "agregarReserva ()">
+            Reservar
+        </button>
+
+    </div>
+    <div class = "tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Personas</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+
+            </thead>
+            <tbody>
+                <tr *ngFor = "let reserva of reservas">
+                    <td>{{ reserva.cliente }}</td>
+                    <td>{{ reserva.fecha }}</td>
+                    <td>{{ reserva.personas }}</td>
+                    <td>{{ reserva.estado }}</td>
+                    <td>
+
+                        <button
+                            class = "eliminar"
+                            (click) = "eliminarReserva (reserva.id)">
+                            Cancelar
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</app-layout>

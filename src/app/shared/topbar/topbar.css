@@ -1,0 +1,31 @@
+.topbar{
+    height:80px;
+    background:#1f1f1f;
+    border-bottom:1px solid #333;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 2rem;}
+
+.user-info{
+    display:flex;
+    align-items:center;
+    gap:1rem;}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#ffb347;
+    color:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;}
+
+.topbar button{
+    background:#ffb347;
+    border:none;
+    padding:0.7rem 1rem;
+    border-radius:10px;
+    cursor:pointer;}

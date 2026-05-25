@@ -1,1 +1,52 @@
 <p>inventario works!</p>
+
+<app-layout>
+    <h1>Gestión de Inventario</h1>
+    <div class = "formulario">
+        <input
+            type = "text"
+            placeholder = "Nombre producto"
+            [(ngModel)] = "nombre">
+        <input
+            type = "number"
+            placeholder = "Precio"
+            [(ngModel)] = "precio">
+        <input
+            type = "number"
+            placeholder = "Stock"
+            [(ngModel)] = "stock">
+        <button (click) = "agregarProducto ()">
+            Agregar
+        </button>
+    </div>
+    <div class = "tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor = "let producto of productos">
+                    <td>{{ producto.nombre }}</td>
+                    <td>
+                        $ {{ producto.precio }}
+                    </td>
+                    <td>
+                        {{ producto.stock }}
+                    </td>
+                    <td>
+                        <button
+                            class = "eliminar"
+                            (click) = "eliminarProducto (producto.id)">
+                            Eliminar
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</app-layout>

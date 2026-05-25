@@ -1,0 +1,21 @@
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 2rem;
+    margin-top: 2rem;}
+
+.card {
+    background: linear-gradient(145deg,#2a2a2a,#1a1a1a);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #444;
+    box-shadow: 0 0 20px rgba(255,179,71,0.15);}
+
+.card h2 {
+    margin-bottom: 1rem;
+    color: #ffb347;}
+
+.card p {
+    font-size: 3rem;
+    font-weight: bold;}

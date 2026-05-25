@@ -1,1 +1,53 @@
 <p>membresias works!</p>
+
+<app-layout>
+    <h1>Membresías VIP</h1>
+    <div class = "formulario">
+        <input
+            type = "text"
+            placeholder = "Nombre cliente"
+            [(ngModel)] = "nombre">
+
+        <select [(ngModel)] = "nivel">
+            <option>Bronze</option>
+            <option>Silver</option>
+            <option>Gold</option>
+
+        </select>
+        <input
+            type = "number"
+            placeholder = "Descuento"
+            [(ngModel)] = "descuento">
+        <input
+            type = "text"
+            placeholder = "Beneficios"
+            [(ngModel)] = "beneficios">
+        <button (click) = "agregarMembresia()">
+            Agregar
+        </button>
+    </div>
+    <div class = "cards">
+        <div
+            class = "card"
+            *ngFor = "let membresia of membresias">
+
+            <h2>
+                {{ membresia.nombre }}
+            </h2>
+            <h3>
+                {{ membresia.nivel }}
+            </h3>
+            <p>
+                {{ membresia.descuento }}% descuento
+            </p>
+            <p>
+                {{ membresia.beneficios }}
+            </p>
+            <button
+                class = "eliminar"
+                (click) = "eliminarMembresia (membresia.id)">
+                Eliminar
+            </button>
+        </div>
+    </div>
+</app-layout>
