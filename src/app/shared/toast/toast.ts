@@ -8,4 +8,6 @@ import { ToastService } from '../../core/services/toast';
   templateUrl: './toast.html',
   styleUrl: './toast.css'})
 
-export class Toast {constructor (public toastService: ToastService){}}
+export class Toast {
+mostrarToast: any;constructor (public toastService: ToastService){}
+}

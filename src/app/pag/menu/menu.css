@@ -1,8 +1,18 @@
+h1{
+
+    margin-bottom:1rem;
+
+    font-size:2.3rem;
+
+}
+
 .subtitulo{
 
-    margin-bottom:2rem;
+    margin-bottom:3rem;
 
     color:#bbb;
+
+    font-size:1.05rem;
 
 }
 
@@ -11,13 +21,15 @@
     display:grid;
 
     grid-template-columns:
-    repeat(auto-fit,minmax(250px,1fr));
+    repeat(auto-fit,minmax(280px,1fr));
 
     gap:2rem;
 
 }
 
 .menu-card{
+
+    position:relative;
 
     background:
     linear-gradient(
@@ -28,23 +40,56 @@
 
     padding:2rem;
 
-    border-radius:20px;
+    border-radius:24px;
 
     border:1px solid #333;
 
-    transition:0.3s;
+    transition:0.35s;
 
     box-shadow:
     0 0 20px rgba(255,179,71,0.08);
+
+    overflow:hidden;
 
 }
 
 .menu-card:hover{
 
-    transform:translateY(-5px);
+    transform:
+    translateY(-8px)
+    scale(1.02);
 
     box-shadow:
-    0 0 25px rgba(255,179,71,0.25);
+    0 0 30px rgba(255,179,71,0.28);
+
+}
+
+.menu-imagen{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+        145deg,
+        #2f2f2f,
+        #1c1c1c
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:1.5rem;
+
+    border:1px solid #444;
 
 }
 
@@ -54,22 +99,95 @@
 
     margin-bottom:1rem;
 
+    font-size:1.5rem;
+
 }
 
 .menu-card p{
 
     color:#ddd;
 
-    margin-bottom:1.5rem;
+    margin-bottom:1.8rem;
+
+    line-height:1.5;
 
 }
 
 .menu-card span{
 
-    font-size:1.2rem;
+    display:block;
+
+    font-size:1.4rem;
 
     font-weight:bold;
 
     color:#fff;
+
+    margin-bottom:1.5rem;
+
+}
+
+.menu-card button{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#ffb347;
+
+    color:black;
+
+    font-weight:bold;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.menu-card button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 20px rgba(255,179,71,0.35);
+
+}
+
+.badge{
+
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    background:#ffb347;
+
+    color:black;
+
+    padding:0.4rem 0.9rem;
+
+    border-radius:30px;
+
+    font-size:0.8rem;
+
+    font-weight:bold;
+
+}
+
+@media(max-width:768px){
+
+    .menu-grid{
+
+        grid-template-columns:1fr;
+
+    }
 
 }

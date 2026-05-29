@@ -14,6 +14,7 @@ export class DashboardAdmin {
   totalClientes = 0;
   totalReservas = 0;
   totalMembresias = 0;
+  pedidos: any[] = [];
 
   constructor (){this.cargarDatos ();}
 
@@ -22,8 +23,10 @@ export class DashboardAdmin {
     const clientes = JSON.parse (localStorage.getItem ('clientes') || '[]');
     const reservas = JSON.parse (localStorage.getItem ('reservas') || '[]');
     const membresias = JSON.parse (localStorage.getItem ('membresias') || '[]');
+    const pedidos = JSON.parse (localStorage.getItem ('pedidos') || '[]');
 
     this.totalProductos = productos.length;
     this.totalClientes = clientes.length;
     this.totalReservas = reservas.length;
-    this.totalMembresias = membresias.length;}}
+    this.totalMembresias = membresias.length;
+    this.pedidos = pedidos;}}

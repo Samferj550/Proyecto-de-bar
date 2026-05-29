@@ -7,6 +7,7 @@ export class ToastService {
   mensaje = '';
   tipo = 'success';
   visible = false;
+  mostrarToast: any;
 
   mostrar (mensaje: string, tipo: string = 'success'){
     this.mensaje = mensaje;

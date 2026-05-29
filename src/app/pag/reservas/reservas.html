@@ -5,41 +5,40 @@
             type = "text"
             placeholder = "Nombre cliente"
             [(ngModel)] = "cliente">
-
         <input
             type = "date"
             [(ngModel)] = "fecha">
-
+        <input
+            type = "time"
+            [(ngModel)] = "hora">
         <input
             type = "number"
             placeholder = "Personas"
             [(ngModel)] = "personas">
-
         <button (click) = "agregarReserva ()">
             Reservar
         </button>
-
-        <h2 class = "titulo-calendario">
-            Reservas Registradas
-        </h2>
+    </div>
+    <h2 class = "titulo-calendario">
+        Reservas Registradas
+    </h2>
     <div class = "reservas-grid">
-    <div
-        class = "reserva-card"
-        *ngFor = "let reserva of reservas">
-        <h3>
-            {{ reserva.cliente }}
-        </h3>
-        <p>
-            {{ reserva.fecha }}
-        </p>
-        <p>
-            {{ reserva.hora }}
-        </p>
-        <p>
-            {{ reserva.personas }} personas
-        </p>
-    </div>
-    </div>
+        <div
+            class = "reserva-card"
+            *ngFor = "let reserva of reservas">
+            <h3>
+                {{ reserva.cliente }}
+            </h3>
+            <p>
+                {{ reserva.fecha }}
+            </p>
+            <p>
+                {{ reserva.hora }}
+            </p>
+            <p>
+                {{ reserva.personas }} personas
+            </p>
+        </div>
     </div>
     <div class = "tabla">
         <table>
@@ -51,7 +50,6 @@
                     <th>Estado</th>
                     <th>Acciones</th>
                 </tr>
-
             </thead>
             <tbody>
                 <tr *ngFor = "let reserva of reservas">
@@ -60,7 +58,6 @@
                     <td>{{ reserva.personas }}</td>
                     <td>{{ reserva.estado }}</td>
                     <td>
-
                         <button
                             class = "eliminar"
                             (click) = "eliminarReserva (reserva.id)">

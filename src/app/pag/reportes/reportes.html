@@ -1,30 +1,100 @@
 <app-layout>
-    <h1>Reportes del Sistema</h1>
+
+    <div class="top-reportes">
+
+        <div>
+            <h1>Centro de Analíticas</h1>
+
+            <p class="subtitulo">
+                Estadísticas generales del sistema Bar Cabaña
+            </p>
+        </div>
+
         <button
-            class = "btn-pdf"
-            (click) = "exportarPDF()">
+            class="btn-pdf"
+            (click)="exportarPDF()">
+
             Exportar PDF
         </button>
-    <div class = "stats">
-        <div class = "card">
+
+    </div>
+
+    <div class="stats">
+
+        <div class="card">
+            <span>📦</span>
+
             <h2>Productos</h2>
 
             <p>{{ totalProductos }}</p>
         </div>
-        <div class = "card">
+
+        <div class="card">
+            <span>👥</span>
+
             <h2>Clientes</h2>
+
             <p>{{ totalClientes }}</p>
         </div>
-        <div class = "card">
+
+        <div class="card">
+            <span>📅</span>
+
             <h2>Reservas</h2>
+
             <p>{{ totalReservas }}</p>
         </div>
-        <div class = "card">
-            <h2>Membresías</h2>
+
+        <div class="card">
+            <span>⭐</span>
+
+            <h2>Membresías VIP</h2>
+
             <p>{{ totalMembresias }}</p>
         </div>
-        <div class="grafica-container">
-            <canvas id="grafica"></canvas>
+
+        <div class="card">
+            <span>💰</span>
+
+            <h2>Ventas</h2>
+
+            <p>{{ totalVentas }}</p>
         </div>
+
     </div>
+
+    <div class="contenedor-graficas">
+
+        <div class="grafica-container">
+
+            <h2>Resumen General</h2>
+
+            <canvas id="grafica"></canvas>
+
+        </div>
+
+        <div class="actividad">
+
+            <h2>Actividad Reciente</h2>
+
+            <div class="actividad-item">
+                ✅ Nueva reserva registrada
+            </div>
+
+            <div class="actividad-item">
+                🍷 Pedido VIP enviado
+            </div>
+
+            <div class="actividad-item">
+                📦 Producto agregado al inventario
+            </div>
+
+            <div class="actividad-item">
+                👤 Nuevo cliente registrado
+            </div>
+
+        </div>
+
+    </div>
+
 </app-layout>

@@ -43,20 +43,26 @@ export class Reportes implements AfterViewInit {
 
   ngAfterViewInit (){
     new Chart ('grafica', {
-      type: 'bar',
-      data: {
-        labels: [
+      type: 'doughnut',
+      data: {labels: [
           'Productos',
           'Clientes',
           'Reservas',
           'VIP',
           'Ventas'],
-
-        datasets: [{
-          label: 'Estadísticas',
-          data: [
+      
+        datasets: [{label: 'Estadísticas', data: [
             this.totalProductos,
             this.totalClientes,
             this.totalReservas,
             this.totalMembresias,
-            this.totalVentas]}]}});}}
+            this.totalVentas],
+          
+          backgroundColor: [
+            '#ffb347',
+            '#ff9800',
+            '#ffcc80',
+            '#ff7043',
+            '#ffa726'],
+          
+          borderWidth: 0}]}});}}

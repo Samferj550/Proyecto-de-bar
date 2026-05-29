@@ -41,4 +41,15 @@
             Reportes
         </a>
     </div>
+    <div class = "pedidos-section">
+        <h2>Pedidos Recientes</h2>
+        <div class = "pedidos-grid">
+            <div
+                class = "pedido-card"
+                *ngFor = "let pedido of pedidos">
+                <h3>{{ pedido.producto }}</h3>
+                <p>{{ pedido.precio }}</p>
+            </div>
+        </div>
+    </div>
 </app-layout>

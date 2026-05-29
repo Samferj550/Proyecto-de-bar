@@ -1,45 +1,95 @@
 <app-layout>
+
     <h1>
         Recomendador Inteligente
     </h1>
-    <p class = "subtitulo">
-        ¿Qué deseas hoy?
+
+    <p class="subtitulo">
+        Nuestro sistema analiza tendencias y preferencias.
     </p>
-    <div class = "opciones">
-        <button
-            (click) = "recomendar ('popular')">
-            Bebidas populares
-        </button>
-        <button
-            (click) = "recomendar ('promo')">
-            Promociones
-        </button>
-        <button
-            (click) = "recomendar ('vip')">
-            Recomendaciones VIP
-        </button>
-        <button
-            (click) = "recomendar ('grupos')">
-            Algo para grupos
-        </button>
-        <button
-            (click) = "recomendar ('ligero')">
-            Comida ligera
-        </button>
-        <button
-            (click) = "recomendar ('noche')">
-            Ideal para noche
-        </button>
+
+    <div class="stats-ia">
+
+        <div class="ia-card">
+            <h3>🔥 Más pedido</h3>
+            <p>Mojito Tropical</p>
+        </div>
+
+        <div class="ia-card">
+            <h3>📈 Hora pico</h3>
+            <p>8:00 PM - 10:00 PM</p>
+        </div>
+
+        <div class="ia-card">
+            <h3>⭐ Cliente VIP</h3>
+            <p>Whisky Premium</p>
+        </div>
+
+        <div class="ia-card">
+            <h3>🍕 Favorito grupal</h3>
+            <p>Tabla Mixta</p>
+        </div>
+
     </div>
+
+    <div class="opciones">
+
+        <button
+            (click)="recomendar('popular')">
+
+            🔥 Bebidas populares
+
+        </button>
+
+        <button
+            (click)="recomendar('promo')">
+
+            💸 Promociones
+
+        </button>
+
+        <button
+            (click)="recomendar('vip')">
+
+            ⭐ Recomendaciones VIP
+
+        </button>
+
+        <button
+            (click)="recomendar('grupos')">
+
+            👥 Algo para grupos
+
+        </button>
+
+        <button
+            (click)="recomendar('ligero')">
+
+            🥗 Comida ligera
+
+        </button>
+
+        <button
+            (click)="recomendar('noche')">
+
+            🌙 Ideal para noche
+
+        </button>
+
+    </div>
+
     <div
-        class = "respuesta"
-        *ngIf = "respuesta">
+        class="respuesta"
+        *ngIf="respuesta">
 
         <h2>
-            Recomendación Inteligente
+            🤖 Resultado Inteligente
         </h2>
+
         <pre>
-            {{ respuesta }}
+{{ respuesta }}
         </pre>
+
     </div>
+
 </app-layout>

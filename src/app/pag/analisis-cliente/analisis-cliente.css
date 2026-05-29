@@ -42,3 +42,36 @@ pre {
     font-family: inherit;
     line-height: 1.8;
     color: #eee;}
+
+.stats-ia {
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:1.5rem;
+    margin-bottom:3rem;}
+
+.ia-card {
+    background:
+    linear-gradient(
+        145deg,
+        #242424,
+        #1a1a1a);
+    border:1px solid #333;
+    padding:1.8rem;
+    border-radius:22px;
+    transition:0.3s;
+    box-shadow:
+    0 0 20px rgba(255,179,71,0.08);}
+
+.ia-card:hover {
+    transform:translateY(-5px);
+    box-shadow:
+    0 0 25px rgba(255,179,71,0.28);}
+
+.ia-card h3 {
+    color:#ffb347;
+    margin-bottom:1rem;}
+
+.ia-card p {
+    font-size:1.1rem;
+    color:#eee;}

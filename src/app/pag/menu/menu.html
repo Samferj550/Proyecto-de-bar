@@ -10,6 +10,14 @@
 
         <div class="menu-card">
 
+            <div class="badge">
+                ⭐ VIP
+            </div>
+
+            <div class="menu-imagen">
+                🍹
+            </div>
+
             <h2>Mojito Tropical</h2>
 
             <p>
@@ -18,9 +26,25 @@
 
             <span>$25.000</span>
 
+            <button
+                (click)="pedirProducto(
+                'Mojito Tropical',
+                '$25.000'
+                )">
+                Pedir
+                </button>
+
         </div>
 
         <div class="menu-card">
+
+            <div class="badge">
+                🔥 Popular
+            </div>
+
+            <div class="menu-imagen">
+                🥃
+            </div>
 
             <h2>Whisky Premium</h2>
 
@@ -30,9 +54,25 @@
 
             <span>$45.000</span>
 
+            <button
+                (click)="pedirProducto(
+                'Whisky Premium',
+                '$45.000'
+                )">
+                Pedir
+            </button>
+
         </div>
 
         <div class="menu-card">
+
+            <div class="badge">
+                🍕 Favorito
+            </div>
+
+            <div class="menu-imagen">
+                🍕
+            </div>
 
             <h2>Pizza Artesanal</h2>
 
@@ -42,9 +82,25 @@
 
             <span>$38.000</span>
 
+            <button
+                (click)="pedirProducto(
+                'Pizza Artesanal',
+                '$38.000'
+                )">
+                    Pedir
+                </button>
+
         </div>
 
         <div class="menu-card">
+
+            <div class="badge">
+                👥 Grupal
+            </div>
+
+            <div class="menu-imagen">
+                🧀
+            </div>
 
             <h2>Tabla Mixta</h2>
 
@@ -53,6 +109,14 @@
             </p>
 
             <span>$60.000</span>
+
+            <button
+                (click)="pedirProducto(
+                'Tabla Mixta',
+                '$60.000'
+                )">
+                Pedir
+            </button>
 
         </div>
 
